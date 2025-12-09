@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Selvedge — Seasonal Stitches</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app-container">
+   
+    <div id="canvas-holder"></div>
+
+    
+
+   
+    <div class="controls">
+      <div class="row">
+        <label>SEASON</label>
+        <input id="seasonSlider" type="range" min="0" max="3" step="0.001" value="0">
+        <span id="seasonVal">0.000</span>
+      </div>
+
+      <div class="row">
+        <label>Temperature</label>
+        <input id="tempSlider" type="range" min="-10" max="40" step="0.5" value="18">
+        <span id="tempVal">18 °C</span>
+      </div>
+
+      
+      <div class="row">
+        <button id="useWeatherBtn" type="button">Use my live weather</button>
+        <span id="liveStatus" class="muted"></span>
+      </div>
+
+      <div class="row">
+        <button id="exportBtn" type="button">Export PNG</button>
+      </div>
+      
+
+      <div id="warn"></div>
+    </div>
+  </div>
+
+ 
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
